@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Interactive Tasks</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        h2 { color: navy; border-bottom: 2px solid #ccc; padding-bottom: 5px; }
+        .output { background-color: #f9f9f9; padding: 15px; border-radius: 5px; margin-bottom: 20px; border: 1px solid #ddd; }
+        table { width: 60%; border-collapse: collapse; margin-top: 10px; }
+        th, td { border: 1px solid #aaa; padding: 8px; text-align: center; }
+        th { background-color: #e0e0e0; }
+    </style>
+</head>
+<body>
+
+    <h1>JavaScript Interactive Exercises</h1>
+
+    <div class="output">
+        <script>
+            // Increment/Decrement Example
+            var a = 10;
+            document.write("<h2>Increment & Decrement</h2>");
+            document.write("Initial value of a: " + a + "<br>");
+            document.write("++a: " + (++a) + "<br>");
+            document.write("a++: " + (a++) + "<br>");
+            document.write("--a: " + (--a) + "<br>");
+            document.write("a--: " + (a--) + "<br>");
+            document.write("Now a is: " + a + "<br>");
+
+            // Complex Expression
+            var a2 = 2, b2 = 1;
+            var result = --a2 - --b2 + ++b2 + b2--;
+            document.write("<h2>Complex Expression</h2>");
+            document.write("Result: " + result + "<br>");
+
+            // Greeting
+            var userName = prompt("Please enter your name:");
+            if (userName) alert("Hello, " + userName + "! Welcome.");
+
+            // Multiplication Table
+            var inputNumber = prompt("Enter a number for the multiplication table (default 5):");
+            var tableNum = parseInt(inputNumber) || 5;
+            document.write("<h2>Multiplication Table of " + tableNum + "</h2>");
+            for (let i = 1; i <= 10; i++) {
+                document.write(tableNum + " x " + i + " = " + (tableNum * i) + "<br>");
+            }
+
+            // Marks Sheet
+            var subject1 = prompt("Enter Subject 1:");
+            var subject2 = prompt("Enter Subject 2:");
+            var subject3 = prompt("Enter Subject 3:");
+            var marks1 = parseFloat(prompt("Marks for " + subject1 + ":")) || 0;
+            var marks2 = parseFloat(prompt("Marks for " + subject2 + ":")) || 0;
+            var marks3 = parseFloat(prompt("Marks for " + subject3 + ":")) || 0;
+            var total = 300, obtained = marks1 + marks2 + marks3;
+            var percentage = (obtained / total) * 100;
+
+            document.write("<h2>Marks Sheet</h2>");
+            document.write("<table><tr><th>Subject</th><th>Total</th><th>Obtained</th></tr>");
+            document.write("<tr><td>" + subject1 + "</td><td>100</td><td>" + marks1 + "</td></tr>");
+            document.write("<tr><td>" + subject2 + "</td><td>100</td><td>" + marks2 + "</td></tr>");
+            document.write("<tr><td>" + subject3 + "</td><td>100</td><td>" + marks3 + "</td></tr>");
+            document.write("<tr><th>Total</th><th>300</th><th>" + obtained + "</th></tr>");
+            document.write("</table>");
+            document.write("<p>Overall Percentage: " + percentage.toFixed(2) + "%</p>");
+        </script>
+    </div>
+
+</body>
+</html>
